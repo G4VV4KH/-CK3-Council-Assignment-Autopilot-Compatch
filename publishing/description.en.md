@@ -1,6 +1,6 @@
 # [compatch] CAA + CA
 
-**Version 0.1.2 · Targets CK3 1.21.0.3**
+**Version 0.1.2 · Targets CK3 1.21.1**
 
 [Council Assignment Automation](https://steamcommunity.com/sharedfiles/filedetails/?id=3815689627) handles councillor appointments. [Council Autopilot](https://steamcommunity.com/sharedfiles/filedetails/?id=3814775890) manages their tasks. With CAA 0.1.2 and Autopilot 1.1.6, you can use both mods together directly.
 
