@@ -1,12 +1,12 @@
 # [compatch] CAA + CA
 
-**Version 0.1.2 · Targets CK3 1.21.1**
+**Version 0.1.2 · Targets CK3 1.21.2**
 
-[Council Assignment Automation](https://steamcommunity.com/sharedfiles/filedetails/?id=3815689627) handles councillor appointments. [Council Autopilot](https://steamcommunity.com/sharedfiles/filedetails/?id=3814775890) manages their tasks. With CAA 0.1.2 and Autopilot 1.1.6, you can use both mods together directly.
+[Council Assignment Automation](https://steamcommunity.com/sharedfiles/filedetails/?id=3815689627) handles councillor appointments. [Council Autopilot](https://steamcommunity.com/sharedfiles/filedetails/?id=3814775890) manages their tasks. With CAA 0.1.2 and Autopilot 1.1.7, you can use both mods together directly.
 
 ## Compatibility and load order
 
-**New playsets:** Enable Council Assignment Automation 0.1.2 and Council Autopilot 1.1.6. You can skip this patch.
+**New playsets:** Enable Council Assignment Automation 0.1.2 and Council Autopilot 1.1.7. You can skip this patch.
 
 **Existing subscribers:** Version 0.1.2 retires the old council window and task-button overrides. You can remove the patch from your playset or leave the updated copy last: Council Assignment Automation → Council Autopilot → [compatch] CAA + CA.
 
